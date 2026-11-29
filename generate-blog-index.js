@@ -311,7 +311,7 @@ function generateBlogPage(post) {
       gtag("config", "G-LEBDJN7H6D");
     </script>
 
-    <link rel="shortcut icon" href="../assets/images/icon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="../assets/images/icon.ico?v=20261129-1" type="image/x-icon" />
     <link rel="stylesheet" href="../assets/css/style.css?v=20261118-1" />
     <link rel="stylesheet" href="../assets/css/field-notes.css?v=20261118-2" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
