@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="272" viewBox="0 0 736 272" role="img" aria-labelledby="title description">
+  <title id="title">Silver, gold, and black favicon options</title>
+  <desc id="description">The same monogram in three colorways, enlarged and at 16 pixels on light and dark browser tabs. Silver has black letters with an antique gold stroke. Gold has black letters on a gold and silver tile. Black has silver letters with a gold stroke.</desc>
+  <style>
+    text { fill: #171719; font-family: "Segoe UI", Arial, sans-serif }
+    .title { font-size: 24px; font-weight: 600; letter-spacing: -.45px }
+    .size { font-size: 12px; fill: #575a5f }
+    .label { font-size: 18px; font-weight: 600 }
+    .tab { font-size: 11.5px }
+  </style>
+  <defs>
+    <path id="letters" d="M6.25 5.5v13h3.5m2.5 0v-13h2.5a4.15 4.15 0 0 1 .5 8.27"/>
+    <path id="sweep" d="M3.75 12.75c2.55-2.6 5.7-3.05 8.5-1.55 2.55 1.38 4.7 4.22 6.95 7.3"/>
+    <clipPath id="tile"><rect width="24" height="24" rx="5"/></clipPath>
+    <clipPath id="sample"><rect width="216" height="145" rx="8"/></clipPath>
+    <symbol id="silver" viewBox="0 0 24 24">
+      <rect width="24" height="24" rx="5" fill="#D5D8DC"/>
+      <g fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+        <use href="#letters" stroke="#171719"/>
+        <use href="#sweep" stroke="#795718"/>
+      </g>
+    </symbol>
+    <symbol id="gold" viewBox="0 0 24 24">
+      <rect width="24" height="24" rx="5" fill="#D9B96F"/>
+      <path d="M4.5 24 24 7.5V24Z" fill="#D5D8DC" clip-path="url(#tile)"/>
+      <g fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+        <use href="#letters" stroke="#171719"/>
+        <use href="#sweep" stroke="#171719"/>
+      </g>
+    </symbol>
+    <symbol id="black" viewBox="0 0 24 24">
+      <rect width="24" height="24" rx="5" fill="#171719"/>
+      <g fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+        <use href="#letters" stroke="#D5D8DC"/>
+        <use href="#sweep" stroke="#E0BC6B"/>
+      </g>
+    </symbol>
+  </defs>
+  <rect width="736" height="272" fill="#fff"/>
+  <text class="title" x="28" y="40">Favicon colors</text>
+  <text class="size" x="708" y="40" text-anchor="end">64 px preview · 16 px in browser tabs</text>
+  <g transform="translate(28 60)">
+    <g clip-path="url(#sample)">
+      <rect width="216" height="105" fill="#f3f3f2"/>
+      <use href="#silver" x="76" y="20" width="64" height="64"/>
+      <rect y="105" width="108" height="40" fill="#e7e8e7"/>
+      <rect x="108" y="105" width="108" height="40" fill="#303135"/>
+      <use href="#silver" x="10" y="117" width="16" height="16"/>
+      <text class="tab" x="32" y="129">Leo Cheung</text>
+      <use href="#silver" x="118" y="117" width="16" height="16"/>
+      <text class="tab" x="140" y="129" style="fill:#f8f8f8">Leo Cheung</text>
+    </g>
+    <text class="label" x="0" y="177">Silver</text>
+  </g>
+  <g transform="translate(260 60)">
+    <g clip-path="url(#sample)">
+      <rect width="216" height="105" fill="#f3f3f2"/>
+      <use href="#gold" x="76" y="20" width="64" height="64"/>
+      <rect y="105" width="108" height="40" fill="#e7e8e7"/>
+      <rect x="108" y="105" width="108" height="40" fill="#303135"/>
+      <use href="#gold" x="10" y="117" width="16" height="16"/>
+      <text class="tab" x="32" y="129">Leo Cheung</text>
+      <use href="#gold" x="118" y="117" width="16" height="16"/>
+      <text class="tab" x="140" y="129" style="fill:#f8f8f8">Leo Cheung</text>
+    </g>
+    <text class="label" x="0" y="177">Gold</text>
+  </g>
+  <g transform="translate(492 60)">
+    <g clip-path="url(#sample)">
+      <rect width="216" height="105" fill="#f3f3f2"/>
+      <use href="#black" x="76" y="20" width="64" height="64"/>
+      <rect y="105" width="108" height="40" fill="#e7e8e7"/>
+      <rect x="108" y="105" width="108" height="40" fill="#303135"/>
+      <use href="#black" x="10" y="117" width="16" height="16"/>
+      <text class="tab" x="32" y="129">Leo Cheung</text>
+      <use href="#black" x="118" y="117" width="16" height="16"/>
+      <text class="tab" x="140" y="129" style="fill:#f8f8f8">Leo Cheung</text>
+    </g>
+    <text class="label" x="0" y="177">Black</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Leo Cheung monogram</title>
+  <defs>
+    <radialGradient id="black" cx="30%" cy="7%" r="83%">
+      <stop stop-color="#201f23"/>
+      <stop offset=".72" stop-color="#17181c"/>
+      <stop offset="1" stop-color="#15161a"/>
+    </radialGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fbcb43"/>
+      <stop offset="1" stop-color="#f5b909"/>
+    </linearGradient>
+    <linearGradient id="silver" gradientUnits="userSpaceOnUse" x1="9.02" y1="10.38" x2="18.5" y2="11.47">
+      <stop offset=".54" stop-color="#f8f9fa" stop-opacity="0"/>
+      <stop offset=".70" stop-color="#f8f9fa" stop-opacity=".16"/>
+      <stop offset=".79" stop-color="#f8f9fa" stop-opacity=".53"/>
+      <stop offset=".86" stop-color="#f8f9fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="24" height="24" rx="6.1" fill="url(#black)"/>
+  <g fill="none" stroke="#f7f8f9" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.98 6.04v11.43q0 .49.49.49h3.39m2.27-9.25v9.32"/>
+    <circle cx="13.72" cy="10.38" r="4.73" stroke="url(#gold)"/>
+    <circle cx="13.72" cy="10.38" r="4.73" stroke="url(#silver)"/>
+    <path d="M5.98 12.10c4.18-2.36 8.37-.23 12.56 6.04"/>
+  </g>
+</svg>

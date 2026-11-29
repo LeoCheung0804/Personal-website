@@ -104,7 +104,7 @@
   .brick-explorer__inspector { padding: 20px 14px; }
 }
 @media (max-width: 700px) {
-  .brick-explorer__cycle { padding: 18px; }
+  .brick-explorer__cycle { padding: 18px; border-top: 1px solid var(--brick-rule); border-bottom: 0; }
   .brick-explorer__cycle-heading { display: block; }
   .brick-explorer__cycle-actions { margin-top: 12px; justify-content: space-between; gap: 8px; }
   .brick-explorer__cycle-actions button { font-size: 11px; }
@@ -120,7 +120,7 @@
   .brick-explorer__tools button + button::before { display: none; }
   .brick-explorer__tools svg { display: block; }
   .brick-explorer .brick-explorer__tools span { display: none; }
-  .brick-explorer__picker { display: flex; align-items: center; position: relative; margin: 0 18px; border-bottom: 1px solid var(--brick-rule); }
+  .brick-explorer__picker { display: flex; align-items: center; position: relative; margin-bottom: 16px; border-bottom: 1px solid var(--brick-rule); }
   .brick-explorer__picker select { width: 100%; min-width: 0; min-height: 50px; padding: 12px 28px 12px 0; appearance: none; border: 0; border-radius: 0; background: var(--brick-bg); color: var(--brick-ink); font: 12px/1.6 var(--ff-poppins); cursor: pointer; }
   .brick-explorer__picker select:focus-visible { outline: 2px solid var(--brick-accent); outline-offset: -2px; }
   .brick-explorer__picker svg { position: absolute; right: 0; width: 18px; height: 18px; pointer-events: none; fill: none; stroke: var(--brick-muted); stroke-width: 1.3; }

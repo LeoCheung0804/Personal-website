@@ -67,6 +67,7 @@ async function initialize() {
   Object.values(models).forEach(model => scene.add(model.object));
   const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, .01, 150);
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const compactLayout = matchMedia('(max-width: 700px)');
   const listeners = new AbortController();
   const on = (element, event, handler, options = {}) => element.addEventListener(event, handler, { ...options, signal: listeners.signal });
   let view = 'site', model = models.site, progress = 0, elevation = 0;
@@ -89,6 +90,7 @@ async function initialize() {
   const zoomSlider = q('#brick-zoom');
   const rotationSlider = q('#brick-rotation'), gripSlider = q('#brick-grip');
   const cycleSlider = q('#brick-cycle'), cyclePlay = q('[data-brick-cycle-play]');
+  const cycleControls = q('[data-brick-cycle-control]');
   const selectionTitle = q('[data-brick-part-title]'), selectionText = q('[data-brick-part-text]');
   const picker = q('[data-brick-picker]');
 
@@ -297,7 +299,7 @@ async function initialize() {
     yaw = view === 'site' && focusAction ? -.58 : model.yaw; pitch = model.pitch; zoom = 1;
     q('[data-brick-elevation-control]').hidden = view !== 'site';
     q('[data-brick-zoom-control]').hidden = view !== 'site';
-    q('[data-brick-cycle-control]').hidden = view !== 'site';
+    cycleControls.hidden = view !== 'site';
     q('[data-brick-separation-control]').hidden = view !== 'detail';
     q('[data-brick-rotation-control]').hidden = view !== 'detail';
     q('[data-brick-grip-control]').hidden = view !== 'detail';
@@ -480,6 +482,14 @@ async function initialize() {
       requestRender();
     }
   });
+  function positionCycleControls() {
+    const focusedControl = document.activeElement;
+    if (compactLayout.matches) q('.brick-explorer__visual').after(cycleControls);
+    else q('.brick-explorer__layout').before(cycleControls);
+    if (cycleControls.contains(focusedControl)) focusedControl.focus({ preventScroll: true });
+  }
+  positionCycleControls();
+  on(compactLayout, 'change', positionCycleControls);
   const resizeObserver = new ResizeObserver(resize); resizeObserver.observe(viewport);
   const activityObserver = new IntersectionObserver(entries => {
     const visible = entries[0].isIntersecting && entries[0].intersectionRatio >= .15;
@@ -487,7 +497,7 @@ async function initialize() {
       if (cyclePlaying) seekCycle(cycleProgress, false);
       return;
     }
-    if (view !== 'site' || reducedMotion.matches || document.hidden || cycleUserPaused) return;
+    if (view !== 'site' || compactLayout.matches || reducedMotion.matches || document.hidden || cycleUserPaused) return;
     if (cycleProgress === 1) cycleProgress = 0;
     cyclePlaying = true; cycleLastTime = null;
     focusCycle(); requestRender();

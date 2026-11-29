@@ -343,6 +343,7 @@ const siteProjects = {
 // Homepage placement is explicit: having a preview caption does not imply
 // membership in Selected work. Featured links open the existing full explorers.
 const homepageWork = {
+  current: "cdpr",
   featured: [
     { key: "tapper", anchor: "robot-explorer" },
     { key: "cuBrick", anchor: "cu-brick-explorer" }
@@ -405,8 +406,8 @@ const translations = {
     "about.title": "Robotics in practice",
     "about.viewProjects": "View projects",
     "about.contact": "Get in touch",
-    "about.paragraph1": "I'm Leo Cheung, a robotics engineer based in Hong Kong. I work on construction robots, humanoid systems, and human-robot control interfaces.",
-    "about.paragraph2": "My work spans mechanical design, electronics, robot software, workspace analysis, and field testing. I am currently developing a cable-driven parallel robot for 3D concrete printing, alongside work on CU-Brick, RoBosun-Tapper, and human-robot interfaces.",
+    "about.intro": "I develop construction robots, humanoids, and human-robot interfaces in Hong Kong.",
+    "about.currentProject": "Ongoing",
     "service.title": "What I do",
     "service.software.title": "Software development",
     "service.software.text": "Develop ROS-based software for robot control, navigation, signal processing, motor control, operator interfaces, and wireless communication.",
@@ -538,8 +539,8 @@ const translations = {
     "about.title": "機械人的設計與實踐",
     "about.viewProjects": "瀏覽項目",
     "about.contact": "聯絡我",
-    "about.paragraph1": "我是 Leo Cheung，一名駐香港的機械人工程師，工作涵蓋建築機械人、人形機械人及人機操控介面。",
-    "about.paragraph2": "我的工作涵蓋機械設計、電子系統、機械人軟件、工作空間分析及現場測試。目前正在開發用於 3D 混凝土打印的纜索驅動並聯機械人，其他項目包括 CU-Brick、RoBosun-Tapper 及人機控制介面。",
+    "about.intro": "我在香港從事機械人設計與測試，涵蓋建築機械人、人形機械人及人機操控介面。",
+    "about.currentProject": "開發中",
     "service.title": "我的工作",
     "service.software.title": "軟件開發",
     "service.software.text": "開發 ROS 控制、自主導航、訊號處理、操作介面、馬達控制及無線通訊軟件，讓軟硬件可靠整合。",
@@ -643,7 +644,7 @@ Object.assign(translations.zhHant, {
 
 const homepageRobotCopy = {
   title: ['Explore the robots', '探索機械人'],
-  intro: ['Pause over a photo or tap to explore in 3D.', '將游標停留在相片上，或輕觸相片以探索 3D 模型。'],
+  intro: ['Pause over a photo or tap for 3D.', '游標停留在相片上，或輕觸查看 3D 模型。'],
   explore: ['Explore in 3D', '探索 3D 模型'],
   project: ['View project', '查看項目'],
   activate: ['View 3D model', '查看 3D 模型'],

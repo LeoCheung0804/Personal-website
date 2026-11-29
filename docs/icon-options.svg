@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="862" height="462" viewBox="0 0 862 462" role="img" aria-labelledby="title description">
+  <title id="title">Hardware shapes and favicon colors for Leo Cheung’s portfolio</title>
+  <desc id="description">Four independent hardware choices and four color treatments of the existing monogram. Each favicon also appears at browser tab size against light and dark tab bars.</desc>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #17221c }
+    .heading { font-size: 24px; font-weight: 600; letter-spacing: -.6px }
+    .note { font-size: 13px; fill: #526057 }
+    .code { font: 13px Consolas, monospace; fill: #526057 }
+    .name { font-size: 16px; font-weight: 600 }
+    .tab { font-size: 11px }
+  </style>
+  <defs>
+    <symbol id="hardware-1" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h12M4.5 21v-1.5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2V21"/>
+    <path d="m5.3 10.7 2.45 6.8m.5-7.6 3.5 7.6M7 6.7l7-3.35a1.8 1.8 0 0 1 2.4.85l1.1 2.3M8.55 9.1l6.05-2.9"/>
+    <circle cx="6.3" cy="8.7" r="2.15"/>
+    <path d="m19 9.1-1.4-2.9-3.8 1.85 1.4 2.9"/></g>
+    </symbol>
+    <symbol id="hardware-2" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5.7" y="5.7" width="12.6" height="12.6" rx="2.6"/>
+    <rect x="9.6" y="9.6" width="4.8" height="4.8" rx="1"/>
+    <path d="M9.5 2.8v2.9m5-2.9v2.9M9.5 18.3v2.9m5-2.9v2.9M2.8 9.5h2.9m-2.9 5h2.9m12.6-5h2.9m-2.9 5h2.9"/></g>
+    </symbol>
+    <symbol id="hardware-3" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.25v10.5l3.5 4.5V10.5h4.25M3 6.75h7.75m4.5 0h5.5v3.75h-5.5"/>
+    <path d="M10.75 5.25h4.5v7h-1.5v2.5l-3 4.5z"/></g>
+    </symbol>
+    <symbol id="hardware-4" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.75h3.5a2 2 0 0 1 2 2v6.65a2.1 2.1 0 0 0 2.1 2.1h6.65a2 2 0 0 1 2 2V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4.75a2 2 0 0 1 2-2Z"/>
+    <circle cx="6.75" cy="6.5" r="1.5"/><circle cx="17.45" cy="17.25" r="1.5"/></g>
+    </symbol>
+    <symbol id="monogram" viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="var(--tile)"/>
+  <g fill="none" stroke="var(--ink)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.25 5.5v13h3.5m2.5 0v-13h2.5a4.15 4.15 0 0 1 .5 8.27"/>
+    <path d="M3.75 12.75c2.55-2.6 5.7-3.05 8.5-1.55 2.55 1.38 4.7 4.22 6.95 7.3"/>
+  </g></symbol>
+    <clipPath id="sample"><rect width="190" height="97" rx="8"/></clipPath>
+    <clipPath id="favicon-sample"><rect width="190" height="132" rx="8"/></clipPath>
+  </defs>
+  <rect width="862" height="462" fill="#fff"/>
+  <text class="heading" x="28" y="40">Hardware shape</text>
+  <text class="note" text-anchor="end" x="834" y="39">48 px on dark · 36 px on light</text>
+  <g transform="translate(28 59)">
+    <g clip-path="url(#sample)">
+      <rect width="95" height="97" fill="#101714"/><rect x="95" width="95" height="97" fill="#eff3f0"/>
+      <use href="#hardware-1" x="23.5" y="24.5" width="48" height="48" color="#f2b84b"/>
+      <use href="#hardware-1" x="124.5" y="30.5" width="36" height="36" color="#946014"/>
+    </g>
+    <text class="code" x="0" y="123">H1</text><text class="name" x="29" y="123">Robot arm</text>
+  </g>
+  <g transform="translate(233 59)">
+    <g clip-path="url(#sample)">
+      <rect width="95" height="97" fill="#101714"/><rect x="95" width="95" height="97" fill="#eff3f0"/>
+      <use href="#hardware-2" x="23.5" y="24.5" width="48" height="48" color="#f2b84b"/>
+      <use href="#hardware-2" x="124.5" y="30.5" width="36" height="36" color="#946014"/>
+    </g>
+    <text class="code" x="0" y="123">H2</text><text class="name" x="29" y="123">Microchip</text>
+  </g>
+  <g transform="translate(438 59)">
+    <g clip-path="url(#sample)">
+      <rect width="95" height="97" fill="#101714"/><rect x="95" width="95" height="97" fill="#eff3f0"/>
+      <use href="#hardware-3" x="23.5" y="24.5" width="48" height="48" color="#f2b84b"/>
+      <use href="#hardware-3" x="124.5" y="30.5" width="36" height="36" color="#946014"/>
+    </g>
+    <text class="code" x="0" y="123">H3</text><text class="name" x="29" y="123">Caliper</text>
+  </g>
+  <g transform="translate(643 59)">
+    <g clip-path="url(#sample)">
+      <rect width="95" height="97" fill="#101714"/><rect x="95" width="95" height="97" fill="#eff3f0"/>
+      <use href="#hardware-4" x="23.5" y="24.5" width="48" height="48" color="#f2b84b"/>
+      <use href="#hardware-4" x="124.5" y="30.5" width="36" height="36" color="#946014"/>
+    </g>
+    <text class="code" x="0" y="123">H4</text><text class="name" x="29" y="123">Machined bracket</text>
+  </g>
+  <path d="M28 207h806" stroke="#dce3dd"/>
+  <text class="heading" x="28" y="248">Favicon color</text>
+  <text class="note" text-anchor="end" x="834" y="247">64 px preview · 16 px in browser tabs</text>
+  <g transform="translate(28 267)" style="--tile:#292C30;--ink:#F5F4EF">
+    <g clip-path="url(#favicon-sample)">
+      <rect width="190" height="96" fill="#f2f4f2"/>
+      <use href="#monogram" x="63" y="16" width="64" height="64" />
+      <rect y="96" width="95" height="36" fill="#e4e8e5"/><rect x="95" y="96" width="95" height="36" fill="#292d30"/>
+      <use href="#monogram" x="8" y="106" width="16" height="16" /><text class="tab" x="29" y="118">Leo Cheung</text>
+      <use href="#monogram" x="103" y="106" width="16" height="16" /><text class="tab" x="124" y="118" style="fill:#f4f6f5">Leo Cheung</text>
+    </g>
+    <text class="code" x="0" y="158">F1</text><text class="name" x="29" y="158">Graphite</text>
+  </g>
+  <g transform="translate(233 267)" style="--tile:#244EA5;--ink:#EFF6FF">
+    <g clip-path="url(#favicon-sample)">
+      <rect width="190" height="96" fill="#f2f4f2"/>
+      <use href="#monogram" x="63" y="16" width="64" height="64" />
+      <rect y="96" width="95" height="36" fill="#e4e8e5"/><rect x="95" y="96" width="95" height="36" fill="#292d30"/>
+      <use href="#monogram" x="8" y="106" width="16" height="16" /><text class="tab" x="29" y="118">Leo Cheung</text>
+      <use href="#monogram" x="103" y="106" width="16" height="16" /><text class="tab" x="124" y="118" style="fill:#f4f6f5">Leo Cheung</text>
+    </g>
+    <text class="code" x="0" y="158">F2</text><text class="name" x="29" y="158">Blueprint</text>
+  </g>
+  <g transform="translate(438 267)" style="--tile:#C2E3D1;--ink:#153D35">
+    <g clip-path="url(#favicon-sample)">
+      <rect width="190" height="96" fill="#f2f4f2"/>
+      <use href="#monogram" x="63" y="16" width="64" height="64" />
+      <rect y="96" width="95" height="36" fill="#e4e8e5"/><rect x="95" y="96" width="95" height="36" fill="#292d30"/>
+      <use href="#monogram" x="8" y="106" width="16" height="16" /><text class="tab" x="29" y="118">Leo Cheung</text>
+      <use href="#monogram" x="103" y="106" width="16" height="16" /><text class="tab" x="124" y="118" style="fill:#f4f6f5">Leo Cheung</text>
+    </g>
+    <text class="code" x="0" y="158">F3</text><text class="name" x="29" y="158">Celadon</text>
+  </g>
+  <g transform="translate(643 267)" style="--tile:#F0B59C;--ink:#552C25">
+    <g clip-path="url(#favicon-sample)">
+      <rect width="190" height="96" fill="#f2f4f2"/>
+      <use href="#monogram" x="63" y="16" width="64" height="64" />
+      <rect y="96" width="95" height="36" fill="#e4e8e5"/><rect x="95" y="96" width="95" height="36" fill="#292d30"/>
+      <use href="#monogram" x="8" y="106" width="16" height="16" /><text class="tab" x="29" y="118">Leo Cheung</text>
+      <use href="#monogram" x="103" y="106" width="16" height="16" /><text class="tab" x="124" y="118" style="fill:#f4f6f5">Leo Cheung</text>
+    </g>
+    <text class="code" x="0" y="158">F4</text><text class="name" x="29" y="158">Terracotta</text>
+  </g>
+</svg>

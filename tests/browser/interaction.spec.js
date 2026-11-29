@@ -42,6 +42,22 @@ async function hoverPhoto(page, photo) {
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
 }
 
+test('the mobile About link opens at the name card and shows the first robot photo', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/#about');
+  await expect(page.locator('.sidebar-info')).toBeInViewport({ ratio: 1 });
+  const photo = page.locator('[data-robot-preview="tapper"] [data-preview-viewport] img');
+  await expect(photo).toBeInViewport({ ratio: .4 });
+
+  const project = page.locator('.home-intro__project');
+  await expect(project).toContainText('CDPR for 3D Concrete Printing');
+  await page.locator('[data-lang-btn]').click();
+  await expect(project).toContainText('開發中');
+  await expect(project).toContainText('CDPR：3D 混凝土打印');
+  await project.click();
+  await expect(page).toHaveURL(/\/cdpr\.html$/);
+});
+
 test('homepage model controls work by keyboard, fit mobile, and return focus to the photo action', async ({ page, localSite }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/#about');
@@ -242,6 +258,33 @@ test('CU-Brick camera controls preserve a paused cycle and reset the camera stat
   await expect(viewer.locator('[data-brick-zoom-output]')).toHaveText('100%');
   await expect(viewer.locator('[data-brick-action-focus]')).toHaveAttribute('aria-pressed', 'false');
   await expect(viewer.locator('[data-brick-cycle-play]')).toHaveAttribute('aria-pressed', 'false');
+});
+
+test('CU-Brick puts the model above playback on phones and waits for Play', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/yes.html#cu-brick-explorer');
+  const viewer = page.locator('[data-brick-explorer]');
+  const cycle = viewer.locator('[data-brick-cycle-control]');
+  const play = cycle.locator('[data-brick-cycle-play]');
+  await expect(viewer).toHaveAttribute('data-state', 'ready', { timeout: 15000 });
+  await expect(viewer.locator('canvas')).toBeInViewport({ ratio: .95 });
+  await expect(viewer.locator('.brick-explorer__visual + [data-brick-cycle-control]')).toBeVisible();
+  await expect(play).toHaveText('Play cycle');
+  await play.click();
+  await expect(play).toHaveAttribute('aria-pressed', 'true');
+  await expect(viewer).not.toHaveAttribute('data-cycle', '0');
+  await play.click();
+  await expect(play).toHaveAttribute('aria-pressed', 'false');
+
+  await viewer.locator('[data-brick-view="detail"]').click();
+  await expect(cycle).toBeHidden();
+  await expect(viewer.locator('[data-brick-picker]')).toBeVisible();
+  await viewer.locator('[data-brick-view="site"]').click();
+  await play.focus();
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await expect(viewer.locator('[data-brick-cycle-control] + .brick-explorer__layout')).toBeVisible();
+  await expect(play).toBeFocused();
 });
 
 test('CU-Brick selects the clicked pole during Focus action', async ({ page }) => {

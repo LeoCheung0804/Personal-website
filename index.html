@@ -394,7 +394,7 @@
     <link rel="stylesheet" href="./assets/css/style.css?v=20261118-1" />
     <link rel="stylesheet" href="./assets/css/field-notes.css?v=20261118-2" />
     <link rel="stylesheet" href="./assets/css/custom_project_preview.css?v=20261006-1" />
-    <link rel="stylesheet" href="./assets/css/featured-robots.css?v=20261110-1" />
+    <link rel="stylesheet" href="./assets/css/featured-robots.css?v=20261118-3" />
 
     <!--
     - google font link
@@ -416,7 +416,7 @@
     - #MAIN
   -->
 
-    <main>
+    <main id="about">
       <!--
       - #SIDEBAR
     -->
@@ -606,28 +606,29 @@
         - #ABOUT
       -->
 
-        <article class="about active" data-page="about" id="about">
+        <article class="about active" data-page="about">
           <header>
             <h2 class="h2 article-title" data-i18n="about.title">Robotics in practice</h2>
           </header>
 
           <div class="home-intro">
-            <section class="about-text">
-              <p data-i18n="about.paragraph1">I'm Leo Cheung, a robotics engineer based in Hong Kong. I work on construction robots, humanoid systems, and human-robot control interfaces.</p>
+            <div class="about-text">
+              <p data-i18n="about.intro">I develop construction robots, humanoids, and human-robot interfaces in Hong Kong.</p>
               <div class="about-actions">
                 <a href="/#portfolio" data-i18n="about.viewProjects">View projects</a>
                 <a href="/#contact" data-i18n="about.contact">Get in touch</a>
               </div>
-            </section>
-            <section class="about-text">
-              <p data-i18n="about.paragraph2">My work spans mechanical design, electronics, robot software, workspace analysis, and field testing. I am currently developing a cable-driven parallel robot for 3D concrete printing, alongside work on CU-Brick, RoBosun-Tapper, and human-robot interfaces.</p>
-            </section>
+            </div>
+            <a class="home-intro__project" href="cdpr.html">
+              <span class="home-intro__project-status" data-i18n="about.currentProject">Ongoing</span>
+              <span class="home-intro__project-title" data-i18n="project.cdpr.title">CDPR for 3D Concrete Printing</span>
+            </a>
           </div>
 
           <section class="featured-robots" aria-labelledby="featured-robots-title">
             <div class="featured-robots__heading">
               <h3 class="h3" id="featured-robots-title" data-i18n="homepage.title">Explore the robots</h3>
-              <p data-i18n="homepage.intro">Pause over a photo or tap to explore in 3D.</p>
+              <p data-i18n="homepage.intro">Pause over a photo or tap for 3D.</p>
             </div>
             <ul class="featured-robots__list">
               <li class="robot-preview" data-robot-preview="tapper">
@@ -1748,7 +1749,7 @@
     <!--
     - custom js link
   -->
-    <script src="./assets/js/site-data.js?v=20261118-2"></script>
+    <script src="./assets/js/site-data.js?v=20261118-3"></script>
     <script src="./assets/js/preferences.js?v=20261118-1"></script>
     <script src="./assets/js/i18n.js?v=20261118-1"></script>
     <script src="./assets/js/theme.js?v=20261118-1"></script>

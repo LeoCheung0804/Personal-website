@@ -31,7 +31,7 @@ const projectPages = Object.entries(siteProjects).map(([key, project]) => ({
 }));
 
 const requiredIndexTranslationCounts = Object.fromEntries(`
-  accessibility.skipToContent about.paragraph1 about.paragraph2 about.title blog.title
+  accessibility.skipToContent about.currentProject about.intro about.title blog.title
   contact.and contact.apply contact.email contact.employer contact.formTitle
   contact.fullName contact.emailAddress contact.message contact.hongKong contact.location contact.organization contact.privacyPolicy
   contact.recaptchaIntro contact.sendMessage contact.terms contact.title
@@ -57,6 +57,7 @@ Object.assign(requiredIndexTranslationCounts, {
   'filters.management': 6,
   'filters.selectCategory': 2,
   'filters.software': 3,
+  [`project.${homepageWork.current}.title`]: 2,
   'projectPreview.cuBrick': 1,
   'projectPreview.exoskeleton': 1,
   'projectPreview.knowTouch': 1,
@@ -395,11 +396,11 @@ function syncAssetVersions(html) {
     'assets/css/style.css': '20261118-1',
     'assets/css/field-notes.css': '20261118-2',
     'assets/css/custom_project_preview.css': '20261006-1',
-    'assets/css/featured-robots.css': '20261110-1',
+    'assets/css/featured-robots.css': '20261118-3',
     'assets/js/robot-previews.js': '20261109-1',
-    'assets/js/site-data.js': '20261118-2',
-    'assets/css/cu-brick-exploded.css': '20261109-1',
-    'assets/js/cu-brick-exploded.js': '20261118-2',
+    'assets/js/site-data.js': '20261118-3',
+    'assets/css/cu-brick-exploded.css': '20261118-3',
+    'assets/js/cu-brick-exploded.js': '20261118-3',
     'assets/css/tapper-exploded.css': '20261109-1',
     'assets/js/tapper-exploded.js': '20261118-2',
     'assets/js/i18n.js': '20261118-1',
@@ -653,7 +654,13 @@ function syncCanonicalHomepageLinks(html) {
 }
 
 function syncHomepageRouteIds(html, fileLabel) {
-  for (const route of ['about', 'resume', 'portfolio', 'publications', 'blog', 'contact']) {
+  html = updateSingleOpeningTag(
+    html,
+    (_, tagName) => tagName.toLowerCase() === 'main',
+    (openTag) => setAttribute(openTag, 'id', 'about'),
+    `${fileLabel} about route target`
+  );
+  for (const route of ['resume', 'portfolio', 'publications', 'blog', 'contact']) {
     html = updateSingleOpeningTag(
       html,
       (openTag, tagName) => tagName.toLowerCase() === 'article' && getAttribute(openTag, 'data-page') === route,
@@ -1006,7 +1013,7 @@ function syncHomepageProjectLinks(html, fileLabel) {
   });
 
   for (const project of projectPages) {
-    const expectedCount = homepageWork.selected.includes(project.key) ? 2 : 1;
+    const expectedCount = 1 + Number(homepageWork.selected.includes(project.key)) + Number(homepageWork.current === project.key);
     if ((actualCounts[project.key] || 0) !== expectedCount) {
       throw new Error(`${fileLabel}: expected ${expectedCount} link(s) for project ${project.key}.`);
     }
